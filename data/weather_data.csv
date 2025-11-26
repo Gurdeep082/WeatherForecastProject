@@ -1,0 +1,59 @@
+City,Latitude,Longitude,Temperature,Humidity,AQI,WindSpeed,WindDirection
+Mumbai,19.0760,72.8777,31,70,120,12,West
+Pune,18.5204,73.8567,28,55,80,10,East
+Delhi,28.7041,77.1025,34,52,150,16,North
+Bangalore,12.9716,77.5946,26,60,65,8,South
+Chandigarh,30.7333,76.7794,29,48,90,9,North
+Ludhiana,30.9000,75.8573,33,58,110,14,West
+Amritsar,31.6340,74.8723,32,55,105,12,West
+Jalandhar,31.3260,75.5762,31,53,95,11,North
+Patiala,30.3398,76.3869,30,57,100,10,East
+Hisar,29.1492,75.7217,35,45,130,15,West
+Panipat,29.3909,76.9635,34,50,125,14,North
+Karnal,29.6857,76.9905,33,52,120,12,East
+Ambala,30.3752,76.7821,31,56,100,11,South
+
+# Haryana Cities & Villages
+Sirsa,29.5349,75.0280,36,44,135,17,West
+Fatehabad,29.5130,75.4555,35,46,128,15,West
+Tohana,29.7111,75.9031,34,50,120,14,North
+Ratia,29.6904,75.5750,33,52,118,12,East
+Jind,29.3162,76.3144,34,48,122,13,North
+Rohtak,28.8955,76.6066,33,49,119,10,East
+Bahadurgarh,28.6929,76.9243,32,53,110,11,West
+Rewari,28.1970,76.6167,33,45,105,10,South
+Narnaul,28.0440,76.1082,34,43,115,12,West
+Mahendragarh,28.2693,76.1510,33,42,112,10,South
+Kaithal,29.8011,76.3999,33,50,118,12,North
+Pehowa,29.9790,76.5824,32,52,110,11,East
+Kurukshetra,29.9695,76.8783,31,55,105,10,South
+Yamunanagar,30.1290,77.2674,30,58,98,8,East
+Jagadhri,30.1680,77.3030,30,56,96,9,East
+Pinjore,30.8326,76.9185,28,60,85,7,North
+Panchkula,30.6942,76.8606,29,55,90,8,North
+
+# Haryana Villages
+Barara,30.2410,76.9270,31,54,102,10,South
+Shahzadpur,30.4521,76.8700,30,53,100,9,East
+Saha,30.2837,76.9364,31,54,103,10,North
+Kanina,28.3333,76.3167,33,44,110,12,West
+Mandi Dabwali,29.9480,74.7330,36,42,140,18,West
+
+# Punjab Cities & Villages
+Bathinda,30.2100,74.9455,34,52,115,13,West
+Mansa,29.9888,75.3937,33,51,112,12,West
+Barnala,30.3740,75.5480,32,50,108,11,North
+Sangrur,30.2458,75.8420,32,49,110,12,East
+Firozpur,30.9333,74.6167,33,48,118,13,West
+Faridkot,30.6712,74.7559,32,50,112,11,West
+Kapurthala,31.3801,75.3811,30,55,95,9,North
+Hoshiarpur,31.5320,75.9120,29,56,90,8,South
+Pathankot,32.2643,75.6421,28,60,85,7,North
+Gurdaspur,32.0383,75.4057,29,58,88,8,North
+
+# Punjab Villages
+Rayya,31.4110,75.2210,30,54,96,9,North
+Mehta Chowk,31.6232,75.0304,31,52,98,10,West
+Majitha,31.7576,74.9580,30,53,99,10,North
+Khanna,30.7055,76.2215,31,51,104,10,East
+Samrala,30.8385,76.1930,31,52,102,10,East
